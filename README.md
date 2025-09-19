@@ -19,3 +19,10 @@ To run this example:
 ```
 $ uv run python main.py
 ```
+
+This will result in the following output:
+
+```
+OpenAI response: The result of \(2 \times 3 + 4\) is 10.
+OpenAIResponses response:
+```
